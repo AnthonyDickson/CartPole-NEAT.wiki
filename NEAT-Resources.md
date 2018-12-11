@@ -1,0 +1,5 @@
+[ Neuroevolution of augmenting topologies](https://en.wikipedia.org/wiki/Neuroevolution_of_augmenting_topologies)
+[Efficient Evolution of Neural Networks through Complexification](http://nn.cs.utexas.edu/?stanley:phd2004)
+Not NEAT but EANT [Evolving Neural Networks through Augmenting Topologies](https://www.elen.ucl.ac.be/Proceedings/esann/esannpdf/es2005-72.pdf)
+[The Advantages of Generative Grammatical Encodings for Physical Design](http://www.demo.cs.brandeis.edu/papers/hornby_cec01.pdf)
+[Abandoning Objectives: Evolution through the Search for Novelty Alone](https://eplex.cs.ucf.edu/papers/lehman_ecj11.pdf)
