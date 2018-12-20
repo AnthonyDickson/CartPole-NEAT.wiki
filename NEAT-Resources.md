@@ -6,3 +6,6 @@ Evolutionary Acquisition of Neural Topologies](https://www.elen.ucl.ac.be/Procee
 * [Abandoning Objectives: Evolution through the Search for Novelty Alone](https://eplex.cs.ucf.edu/papers/lehman_ecj11.pdf)
 * [Combining NEAT and PSO for learning tactical human behavior](https://link.springer.com/article/10.1007/s00521-014-1761-3)
 * The [original code](http://nn.cs.utexas.edu/keyword?neat-c) and a [slightly tidier version](https://github.com/FernandoTorres/NEAT)
+
+## Recording Video
+[github.com/openai/gym/wiki/FAQ](https://github.com/openai/gym/wiki/FAQ#how-do-i-export-the-run-to-a-video-file)
